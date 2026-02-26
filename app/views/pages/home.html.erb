@@ -1,0 +1,275 @@
+# # # # # <h1><%= @greeting %></h1>
+# # # # # <p>You loaded this page at: <%= @time.strftime("%I:%M %p") %> </p>
+# # # name = "Sayeed"
+
+# # # # def even_odd(number)
+# # # #     unless number.is_a? Numeric
+# # # #         return "A Number was not entered!"
+# # # #     end 
+# # # #     if number% 2 == 0
+# # # #         "The Number is even"
+# # # #     else
+# # # #         "The Number is odd"
+# # # #     end
+# # # # end
+
+# # # # even_odd("Sayeed")
+
+# # # # phrase = ["be","to","not","or","be","to"]
+# # # # puts phrase.reverse.join(" ").capitalize
+
+# # # # Method to check Isogram
+# # # # require 'pry-byebug'
+
+# # # # def isogram?(string)
+# # # #     original_length = string.length
+# # # #     string_array = string.downcase.split
+
+# # # #     binding.pry
+
+    
+# # # #     unique_length = string_array.uniq.length
+# # # #     original_length == unique_length
+# # # # end 
+
+# # # # isogram?("Adi")
+
+# # # # friends = ['Adil','Rizwan','Aman','Hasan','Sheebu','Shakti']
+# # # # invited_list = []
+
+
+# # # # for friend in friends
+# # # #     if friend != 'Shakti'
+# # # #     invited_list.push(friend)
+# # # #     end 
+# # # # end
+
+# # # # friends = ['Adil','Rizwan','Aman','Hasan','Sheebu','Shakti']
+# # # # friends.select{|friend| friend!= "Shakti"}
+
+# # # # puts invited_list
+
+# # # # Or it can  be done as 
+
+# # # # friends = ['Adil','Rizwan','Aman','Hasan','Sheebu','Shakti']
+# # # # friends.each{|friend| puts "HelLo " + friend}
+# # # # invited_list = friends.reject{|friend| friend == 'Shakti' }
+# # # # invited_list
+
+# # # # my_array = [1,2,3]
+# # # # my_array.each do |num|
+# # # #     num *= 2
+# # # #     puts "The new number is #{num}"
+# # # # end
+
+
+# # # # my_hash = {"one"=> 1, "two" => 2, "three" => 3, "four" => 4}
+# # # # my_hash.each{|key,value| puts "#{key} is #{value}"}
+
+# # # # my_hash.each{|pair| puts "The Pair is #{pair}"}
+
+# # # # friends = ['Adil','Rizwan','Aman','Hasan','Sheebu','Shakti']
+# # # # friends.each_with_index{|friend, index| puts friend if index.even?}
+
+# # # # friends = ['Adil','Rizwan','Aman','Hasan','Sheebu','Shakti']
+# # # # shouting_at_friend = []
+# # # # friends.each{|friend| shouting_at_friend.push(friend.upcase)}
+# # # # shouting_at_friend
+
+# # # # Instead of this much line of code we can use map
+# # # # friends = ['Adil','Rizwan','Aman','Hasan','Sheebu','Shakti']
+# # # # friends.map{|friend| friend.upcase}
+
+# # # # my_order = ["Half Kulcha Nahari","Half Mutton Biryani","Half Pasanda"]
+# # # # my_order.map{|item| item.gsub("Half","Full") }
+
+# # # # salaries = [1200,1000,1400,15700]
+# # # # salaries.map{|salary| salary-700}
+
+# # # # my_numbers = [5,6,10,12]
+# # # # # Here the initial value of the accumulator 'sum' is set to 1000
+# # # # my_numbers.reduce(1000){|sum, number| sum + number} 
+
+# # # # votes = ["Sayeed", "Aman", "Junaid", "Sayeed"]
+# # # # votes.reduce(Hash.new(0)) do |result, vote|
+# # # #     result[vote] += 1
+# # # #     result
+# # # # end
+
+# # # # friends = ['Adil','Rizwan','Aman','Hasan','Sheebu','Shakti']
+# # # # friends.map!{|friend| friend.upcase}
+# # # # friends
+
+# # # # friends = ['Adil','Rizwan','Aman','Hasan','Sheebu','Shakti']
+# # # # def invited_friends(friends)
+# # # #     friends.select{|friend| friend!= 'Shakti'}
+# # # # end
+
+# # # # invited_friends(friends)
+
+# # # # Searching for am element without using the include?
+
+# # # # numbers = [1,4,6,3,10]
+# # # # element = 6
+# # # # result = false
+
+# # # # numbers.each do|number|
+# # # #     if number == element
+# # # #         result = true
+# # # #     end
+# # # # end
+
+# # # # result
+
+
+# # # # But this can be more simplified with the use of include?
+
+# # # # numbers = [1,4,6,3,10]
+# # # # numbers.include?(3)
+# # # # numbers.any?{|number| number > 9}
+
+# # # # fruits = ["Pea", "banana", "strawberry", "pineapple"]
+# # # # matches = []
+# # # # result = false
+
+# # # # fruits.each do |fruit|
+# # # #     if fruit.length > 3
+# # # #         matches.push(fruit)
+# # # #     end 
+# # # # end
+
+# # # # result = fruits.length == matches.length
+
+# # # # Now this can be done very easily with the help of all?
+
+# # # # fruits = ["Apple", "banana", "strawberry", "pineapple"]
+# # # # fruits.all?{|fruit| fruit.length > 3}
+
+# # # # fruits = ["Apple", "banana", "strawberry", "pineapple"]
+# # # # fruits.none?{|fruit| fruit.length > 10}
+
+# # # # fruits = ["apple", "banana", "strawberry", "pineapple"]
+# # # # fruits.one?{|fruit| fruit.length > 2}
+
+
+# # # # mutable = Array.new(3,Array.new(3))
+# # # # mutable[0][0] = 100
+# # # # mutable
+# # # # Axe = [[1,2,3],[4,5,6],[7,8,9]]
+# # # # Axe << [10,11,12]
+# # # # Axe[0].push(13)
+# # # # Axe.pop
+# # # # Axe
+
+# # # Axe = [[1,2,3],[4,5,6],[7,8,9]]
+# # # Axe.each_with_index do |row, row_index|
+# # #     puts "Row #{row_index} = #{row}"
+# # # end
+
+# # # To iterate through individual elements inside the row
+# # # Axe.each_with_index do |row, row_index|
+# # #     row.each_with_index do |column, column_index|
+# # #         puts "Row: #{row_index} Column: #{column_index}  = #{column}"
+# # #     end
+# # # end
+
+# # # Axe = [[1,2,3],[4,5,6],[7,8,9]]
+# # # Axe.flatten.each do |value|
+# # #     puts "#{value}"
+# # # end
+
+# # # Multi-dimensional Hash
+# # # Vehicles = {
+# # #     Ayush: {year: 2019, make: "Toyota", model: "Corolla"},
+# # #     Ankit: {year: 2021, make: "BMW", model: "Latest"},
+# # #     Dileep: {year: 2025, make: "Toyota", model: "EV"},
+# # # }
+# # # Vehicles.filter_map { |name, data| name if data[:year] >= 2020 }
+# # # Vehicles.collect{|name,data| name if data[:year] > 2022}
+
+# # # Creating a ceasar_cipher with a shift of e.g 6
+# # def caesar_cipher(text, shift = 5)
+# #   result = ""
+
+# #   text.each_char do |char|
+# #     if char.match(/[A-Z]/)
+# #       result += ((char.ord - 65 + shift) % 26 + 65).chr
+# #     elsif char.match(/[a-z]/)
+# #       result += ((char.ord - 97 + shift) % 26 + 97).chr
+# #     else
+# #       result += char
+# #     end
+# #   end
+
+# #   result
+# # end
+# # caesar_cipher("ABCD",1)
+
+# def substrings(text,dictionary)
+#     result = Hash.new(0)
+#     text_downcase = text.downcase
+#     dictionary.each do |word|
+#         word_downcase = word.downcase
+#         count = text_downcase.scan(word_downcase).length
+#         result[word] = count if count > 0
+#     end
+
+#     result
+# end
+# dictionary = ["below","down","go","going","horn","how","howdy","it","i","low","own","part","partner","sit"]
+# puts substrings("Howdy partner, sit down! How's it going?", dictionary)
+
+# def stock_picker(prices)
+#     best_profit = 0
+#     best_days = []
+
+#     prices.each_with_index do |buy_price, buy_day|
+#         prices.each_with_index do |sell_price, sell_day|
+
+#             if sell_day > buy_day
+#                 profit = sell_price - buy_price
+#                 if profit > best_profit
+#                     best_profit = profit
+#                     best_days = [buy_day, sell_day]
+#                 end
+#             end
+
+#         end
+#     end
+
+#     best_days
+# end
+# puts stock_picker([17,3,6,9,15,8,6,1,10])
+# def bubble_sort(array)
+#     n = array.length
+#     loop do
+#         swapped = false
+#         (n-1).times do |i|
+#             if array[i] > array[i+1]
+#                 array[i],array[i+1] = array[i+1],array[i]
+#                 swapped = true
+#             end
+#         end
+
+#         break unless swapped
+#     end
+#     array
+# end
+
+# p bubble_sort([4,3,78,2,0,2])
+
+def fibonacci(n)
+    return [] if n == 0
+    return [0] if n <=1
+
+    sequence = [0,1]
+
+    while sequence.length < n
+        sequence << sequence[-1] + sequence[-2]
+    end
+
+sequence
+end
+
+p fibonacci(8)
+        
